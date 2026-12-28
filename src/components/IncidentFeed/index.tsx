@@ -39,7 +39,7 @@ export const IncidentFeed = ({
   onAcknowledge,
 }: IncidentFeedProps) => {
   const [searchQuery, setSearchQuery] = useState("");
-  const [isPending, startTransition] = useTransition();
+  const [, startTransition] = useTransition();
   const deferredQuery = useDeferredValue(searchQuery);
 
   const searchInputRef = useRef<HTMLInputElement | null>(null);
