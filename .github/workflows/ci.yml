@@ -21,6 +21,8 @@ jobs:
             command: yarn build
           - title: Prettier
             command: yarn prettier --check .
+          - title: Testing
+            command: yarn test
 
     steps:
       - name: Checkout code
